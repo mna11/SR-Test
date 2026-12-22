@@ -1,0 +1,4 @@
+[submodule "Client/Bin/Resources"]
+	path = Client/Bin/Resources
+	url = https://github.com/mna11/SR-Test-Resources.git
+	branch = main
